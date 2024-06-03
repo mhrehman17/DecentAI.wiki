@@ -1,4 +1,4 @@
-# Welcome to the decai wiki!
+# Welcome to the DecentAI wiki!
 
 ***
 
